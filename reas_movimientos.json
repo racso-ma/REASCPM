@@ -1,5 +1,14 @@
 [
   {
+    "id": "1796234801652-4dypb",
+    "ts": "02-12-2026, 3:06:41 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro10ro",
+    "cantidad": 2,
+    "servicio": "Pabellón Ambulatorio",
+    "fecha": "2026-12-02"
+  },
+  {
     "id": "1796136670757-rsu3b",
     "ts": "01-12-2026, 11:51:10 a. m.",
     "tipo": "salida",
