@@ -1,5 +1,14 @@
 [
   {
+    "id": "1796234810908-7r600",
+    "ts": "02-12-2026, 3:06:50 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro10ro",
+    "cantidad": 3,
+    "servicio": "Gastroscopia",
+    "fecha": "2026-12-02"
+  },
+  {
     "id": "1796234801652-4dypb",
     "ts": "02-12-2026, 3:06:41 p. m.",
     "tipo": "salida",
