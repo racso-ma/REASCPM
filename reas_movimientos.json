@@ -1,5 +1,14 @@
 [
   {
+    "id": "1796391568399-ewfda",
+    "ts": "04-12-2026, 10:39:28 a. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa60am",
+    "cantidad": 50,
+    "servicio": "UPC",
+    "fecha": "2026-12-02"
+  },
+  {
     "id": "1796304812821-ywjy6",
     "ts": "03-12-2026, 10:33:32 a. m.",
     "tipo": "salida",
