@@ -1,5 +1,14 @@
 [
   {
+    "id": "1796834229761-rpxnc",
+    "ts": "09-12-2026, 1:37:09 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am_inc",
+    "cantidad": 50,
+    "servicio": "Hospitalizados 3°",
+    "fecha": "2026-12-09"
+  },
+  {
     "id": "1796834216465-3gl7c",
     "ts": "09-12-2026, 1:36:56 p. m.",
     "tipo": "salida",
