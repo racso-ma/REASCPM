@@ -1,5 +1,23 @@
 [
   {
+    "id": "1796834216465-3gl7c",
+    "ts": "09-12-2026, 1:36:56 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80ro_farm",
+    "cantidad": 50,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "1796834216465-bm7oi",
+    "ts": "09-12-2026, 1:36:56 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 50,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-09"
+  },
+  {
     "id": "1796834159617-akk4a",
     "ts": "09-12-2026, 1:35:59 p. m.",
     "tipo": "entrada",
