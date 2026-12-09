@@ -1,5 +1,45 @@
 [
   {
+    "id": "1796834159617-akk4a",
+    "ts": "09-12-2026, 1:35:59 p. m.",
+    "tipo": "entrada",
+    "insumoId": "bolsa80am_inc",
+    "cantidad": 400,
+    "guia": "342705",
+    "oc": "11111",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "1796834159617-dp1sm",
+    "ts": "09-12-2026, 1:35:59 p. m.",
+    "tipo": "entrada",
+    "insumoId": "bolsa65ro_pel",
+    "cantidad": 100,
+    "guia": "342705",
+    "oc": "11111",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "1796834159617-p38z8",
+    "ts": "09-12-2026, 1:35:59 p. m.",
+    "tipo": "entrada",
+    "insumoId": "bolsa60am",
+    "cantidad": 500,
+    "guia": "342705",
+    "oc": "11111",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "1796834159617-t0gln",
+    "ts": "09-12-2026, 1:35:59 p. m.",
+    "tipo": "entrada",
+    "insumoId": "bolsa80am",
+    "cantidad": 500,
+    "guia": "342705",
+    "oc": "11111",
+    "fecha": "2026-12-09"
+  },
+  {
     "id": "1796834062073-f8e0b",
     "ts": "09-12-2026, 1:34:22 p. m.",
     "tipo": "entrada",
