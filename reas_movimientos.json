@@ -1,5 +1,32 @@
 [
   {
+    "id": "1797004273011-q2kp0",
+    "ts": "11-12-2026, 12:51:13 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 2,
+    "servicio": "Urgencia",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "1797004273010-ek3xm",
+    "ts": "11-12-2026, 12:51:13 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80ro_farm",
+    "cantidad": 50,
+    "servicio": "Urgencia",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "1797004273010-milcm",
+    "ts": "11-12-2026, 12:51:13 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 50,
+    "servicio": "Urgencia",
+    "fecha": "2026-12-11"
+  },
+  {
     "id": "1796834262529-7yvl2",
     "ts": "09-12-2026, 1:37:42 p. m.",
     "tipo": "salida",
