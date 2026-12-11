@@ -1,5 +1,32 @@
 [
   {
+    "id": "1797004717360-uc8lp",
+    "ts": "11-12-2026, 12:58:37 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro01ro",
+    "cantidad": 3,
+    "servicio": "Gastroscopia",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "1797004717360-210nb",
+    "ts": "11-12-2026, 12:58:37 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro10ro",
+    "cantidad": 4,
+    "servicio": "Gastroscopia",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "1797004717360-ytjn6",
+    "ts": "11-12-2026, 12:58:37 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 1,
+    "servicio": "Gastroscopia",
+    "fecha": "2026-12-11"
+  },
+  {
     "id": "1797004273011-q2kp0",
     "ts": "11-12-2026, 12:51:13 p. m.",
     "tipo": "salida",
