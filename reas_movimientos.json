@@ -1,5 +1,41 @@
 [
   {
+    "id": "1797276078338-2e1pf",
+    "ts": "14-12-2026, 4:21:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 4,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "1797276078338-roixb",
+    "ts": "14-12-2026, 4:21:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa60am",
+    "cantidad": 50,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "1797276078338-s5kl5",
+    "ts": "14-12-2026, 4:21:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80ro_farm",
+    "cantidad": 50,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "1797276078338-w2rdv",
+    "ts": "14-12-2026, 4:21:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 25,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-14"
+  },
+  {
     "id": "1797004717360-uc8lp",
     "ts": "11-12-2026, 12:58:37 p. m.",
     "tipo": "salida",
