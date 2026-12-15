@@ -1,5 +1,23 @@
 [
   {
+    "id": "1797359845002-ltp66",
+    "ts": "15-12-2026, 3:37:25 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80ro_farm",
+    "cantidad": 50,
+    "servicio": "UPC",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1797359845002-7n5o8",
+    "ts": "15-12-2026, 3:37:25 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am_inc",
+    "cantidad": 50,
+    "servicio": "UPC",
+    "fecha": "2026-12-15"
+  },
+  {
     "id": "1797359826843-y9sl8",
     "ts": "15-12-2026, 3:37:06 p. m.",
     "tipo": "salida",
