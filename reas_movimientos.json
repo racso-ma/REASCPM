@@ -1,5 +1,23 @@
 [
   {
+    "id": "1797359826843-y9sl8",
+    "ts": "15-12-2026, 3:37:06 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 5,
+    "servicio": "Pabellón Quirúrgico",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1797359826843-7t8hk",
+    "ts": "15-12-2026, 3:37:06 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 100,
+    "servicio": "Pabellón Quirúrgico",
+    "fecha": "2026-12-15"
+  },
+  {
     "id": "1797343863588-p12pp",
     "ts": "15-12-2026, 11:11:03 a. m.",
     "tipo": "salida",
