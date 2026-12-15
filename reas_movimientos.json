@@ -1,5 +1,23 @@
 [
   {
+    "id": "1797343863588-p12pp",
+    "ts": "15-12-2026, 11:11:03 a. m.",
+    "tipo": "salida",
+    "insumoId": "pro06ro",
+    "cantidad": 1,
+    "servicio": "Laboratorio",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1797343863588-49gju",
+    "ts": "15-12-2026, 11:11:03 a. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 1,
+    "servicio": "Laboratorio",
+    "fecha": "2026-12-15"
+  },
+  {
     "id": "1797276078338-2e1pf",
     "ts": "14-12-2026, 4:21:18 p. m.",
     "tipo": "salida",
