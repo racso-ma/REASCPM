@@ -1,6 +1,6 @@
 {
   "bolsa60am": 1430,
-  "bolsa80am": 375,
+  "bolsa80am": 275,
   "bolsa80am_inc": 700,
   "bolsa65ro_pel": 450,
   "bolsa80ro_pel": 200,
@@ -13,7 +13,7 @@
   "pro46am": 1,
   "pro06ro": 343,
   "pro10ro": 190,
-  "pro15ro": 57,
+  "pro15ro": 52,
   "basurero25": 1,
   "basurero25rojo": 0,
   "carro50amarillo": 2,
