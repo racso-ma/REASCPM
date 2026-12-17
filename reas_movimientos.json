@@ -1,5 +1,14 @@
 [
   {
+    "id": "1797531685946-49kwu",
+    "ts": "17-12-2026, 3:21:25 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 25,
+    "servicio": "Laboratorio",
+    "fecha": "2026-12-17"
+  },
+  {
     "id": "1797359845002-ltp66",
     "ts": "15-12-2026, 3:37:25 p. m.",
     "tipo": "salida",
