@@ -1,5 +1,14 @@
 [
   {
+    "id": "1797531798700-7iiwg",
+    "ts": "17-12-2026, 3:23:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 100,
+    "servicio": "Proc. 4° piso",
+    "fecha": "2026-12-17"
+  },
+  {
     "id": "1797531685946-49kwu",
     "ts": "17-12-2026, 3:21:25 p. m.",
     "tipo": "salida",
