@@ -1,5 +1,14 @@
 [
   {
+    "id": "1797961197460-r488p",
+    "ts": "22-12-2026, 2:39:57 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am",
+    "cantidad": 100,
+    "servicio": "Pabellón Quirúrgico",
+    "fecha": "2026-12-22"
+  },
+  {
     "id": "1797880167975-uzg3s",
     "ts": "21-12-2026, 4:09:27 p. m.",
     "tipo": "salida",
