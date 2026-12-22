@@ -1,5 +1,14 @@
 [
   {
+    "id": "1797961295791-2eucy",
+    "ts": "22-12-2026, 2:41:35 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am_inc",
+    "cantidad": 50,
+    "servicio": "UPC",
+    "fecha": "2026-12-22"
+  },
+  {
     "id": "1797961269125-367pn",
     "ts": "22-12-2026, 2:41:09 p. m.",
     "tipo": "ajuste",
