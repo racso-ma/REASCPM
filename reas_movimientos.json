@@ -1,5 +1,23 @@
 [
   {
+    "id": "1797961218749-5jowu",
+    "ts": "22-12-2026, 2:40:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro10ro",
+    "cantidad": 2,
+    "servicio": "Pabellón Ambulatorio",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "1797961218749-cfpva",
+    "ts": "22-12-2026, 2:40:18 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80ro_cito",
+    "cantidad": 20,
+    "servicio": "Pabellón Ambulatorio",
+    "fecha": "2026-12-22"
+  },
+  {
     "id": "1797961197460-r488p",
     "ts": "22-12-2026, 2:39:57 p. m.",
     "tipo": "salida",
