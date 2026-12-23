@@ -1,5 +1,23 @@
 [
   {
+    "id": "1798051743148-fg35t",
+    "ts": "23-12-2026, 3:49:03 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 2,
+    "servicio": "Urgencia",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1798051743148-duwl7",
+    "ts": "23-12-2026, 3:49:03 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa60am",
+    "cantidad": 100,
+    "servicio": "Urgencia",
+    "fecha": "2026-12-23"
+  },
+  {
     "id": "1798051708052-a3i3z",
     "ts": "23-12-2026, 3:48:28 p. m.",
     "tipo": "salida",
