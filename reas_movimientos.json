@@ -1,5 +1,23 @@
 [
   {
+    "id": "1798051708052-a3i3z",
+    "ts": "23-12-2026, 3:48:28 p. m.",
+    "tipo": "salida",
+    "insumoId": "bolsa80am_inc",
+    "cantidad": 100,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1798051708052-htdsl",
+    "ts": "23-12-2026, 3:48:28 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 4,
+    "servicio": "Hospitalizados 2°",
+    "fecha": "2026-12-23"
+  },
+  {
     "id": "1797961295791-2eucy",
     "ts": "22-12-2026, 2:41:35 p. m.",
     "tipo": "salida",
