@@ -1,5 +1,14 @@
 [
   {
+    "id": "1798559039342-peqa9",
+    "ts": "29-12-2026, 12:43:59 p. m.",
+    "tipo": "salida",
+    "insumoId": "pro15ro",
+    "cantidad": 4,
+    "servicio": "Pabellón Quirúrgico",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "1798550868359-oc50p",
     "ts": "29-12-2026, 10:27:48 a. m.",
     "tipo": "salida",
